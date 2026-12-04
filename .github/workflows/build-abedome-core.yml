@@ -129,7 +129,7 @@ jobs:
           tests/scripts/abedome/test_publish_contract.py
 
       - name: Test WebRTC default and custom ICE servers
-        run: python -m pytest -q tests/components/web_rtc/test_init.py
+        run: python -m pytest -q --confcutdir=tests/components/web_rtc tests/components/web_rtc/test_init.py
 
       - name: Verify the published ABEDOME Frontend
         run: |
